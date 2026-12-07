@@ -49,15 +49,40 @@ class CoordinatorStub:
                 request_serializer=labgrid__coordinator__pb2.AddPlaceRequest.SerializeToString,
                 response_deserializer=labgrid__coordinator__pb2.AddPlaceResponse.FromString,
                 _registered_method=True)
+        self.CreatePlace = channel.unary_unary(
+                '/labgrid.Coordinator/CreatePlace',
+                request_serializer=labgrid__coordinator__pb2.CreatePlaceRequest.SerializeToString,
+                response_deserializer=labgrid__coordinator__pb2.CreatePlaceResponse.FromString,
+                _registered_method=True)
         self.DeletePlace = channel.unary_unary(
                 '/labgrid.Coordinator/DeletePlace',
                 request_serializer=labgrid__coordinator__pb2.DeletePlaceRequest.SerializeToString,
                 response_deserializer=labgrid__coordinator__pb2.DeletePlaceResponse.FromString,
                 _registered_method=True)
+        self.GetPlace = channel.unary_unary(
+                '/labgrid.Coordinator/GetPlace',
+                request_serializer=labgrid__coordinator__pb2.GetPlaceRequest.SerializeToString,
+                response_deserializer=labgrid__coordinator__pb2.GetPlaceResponse.FromString,
+                _registered_method=True)
         self.GetPlaces = channel.unary_unary(
                 '/labgrid.Coordinator/GetPlaces',
                 request_serializer=labgrid__coordinator__pb2.GetPlacesRequest.SerializeToString,
                 response_deserializer=labgrid__coordinator__pb2.GetPlacesResponse.FromString,
+                _registered_method=True)
+        self.ListPlaces = channel.unary_unary(
+                '/labgrid.Coordinator/ListPlaces',
+                request_serializer=labgrid__coordinator__pb2.ListPlacesRequest.SerializeToString,
+                response_deserializer=labgrid__coordinator__pb2.ListPlacesResponse.FromString,
+                _registered_method=True)
+        self.ListResources = channel.unary_unary(
+                '/labgrid.Coordinator/ListResources',
+                request_serializer=labgrid__coordinator__pb2.ListResourcesRequest.SerializeToString,
+                response_deserializer=labgrid__coordinator__pb2.ListResourcesResponse.FromString,
+                _registered_method=True)
+        self.ListPlaceResources = channel.unary_unary(
+                '/labgrid.Coordinator/ListPlaceResources',
+                request_serializer=labgrid__coordinator__pb2.ListPlaceResourcesRequest.SerializeToString,
+                response_deserializer=labgrid__coordinator__pb2.ListPlaceResourcesResponse.FromString,
                 _registered_method=True)
         self.AddPlaceAlias = channel.unary_unary(
                 '/labgrid.Coordinator/AddPlaceAlias',
@@ -104,6 +129,16 @@ class CoordinatorStub:
                 request_serializer=labgrid__coordinator__pb2.AllowPlaceRequest.SerializeToString,
                 response_deserializer=labgrid__coordinator__pb2.AllowPlaceResponse.FromString,
                 _registered_method=True)
+        self.SharePlace = channel.unary_unary(
+                '/labgrid.Coordinator/SharePlace',
+                request_serializer=labgrid__coordinator__pb2.SharePlaceRequest.SerializeToString,
+                response_deserializer=labgrid__coordinator__pb2.SharePlaceResponse.FromString,
+                _registered_method=True)
+        self.UnsharePlace = channel.unary_unary(
+                '/labgrid.Coordinator/UnsharePlace',
+                request_serializer=labgrid__coordinator__pb2.UnsharePlaceRequest.SerializeToString,
+                response_deserializer=labgrid__coordinator__pb2.UnsharePlaceResponse.FromString,
+                _registered_method=True)
         self.CreateReservation = channel.unary_unary(
                 '/labgrid.Coordinator/CreateReservation',
                 request_serializer=labgrid__coordinator__pb2.CreateReservationRequest.SerializeToString,
@@ -119,10 +154,25 @@ class CoordinatorStub:
                 request_serializer=labgrid__coordinator__pb2.PollReservationRequest.SerializeToString,
                 response_deserializer=labgrid__coordinator__pb2.PollReservationResponse.FromString,
                 _registered_method=True)
+        self.RefreshReservation = channel.unary_unary(
+                '/labgrid.Coordinator/RefreshReservation',
+                request_serializer=labgrid__coordinator__pb2.RefreshReservationRequest.SerializeToString,
+                response_deserializer=labgrid__coordinator__pb2.RefreshReservationResponse.FromString,
+                _registered_method=True)
         self.GetReservations = channel.unary_unary(
                 '/labgrid.Coordinator/GetReservations',
                 request_serializer=labgrid__coordinator__pb2.GetReservationsRequest.SerializeToString,
                 response_deserializer=labgrid__coordinator__pb2.GetReservationsResponse.FromString,
+                _registered_method=True)
+        self.ListReservations = channel.unary_unary(
+                '/labgrid.Coordinator/ListReservations',
+                request_serializer=labgrid__coordinator__pb2.ListReservationsRequest.SerializeToString,
+                response_deserializer=labgrid__coordinator__pb2.ListReservationsResponse.FromString,
+                _registered_method=True)
+        self.SetPlaceRemotePlaceConfig = channel.unary_unary(
+                '/labgrid.Coordinator/SetPlaceRemotePlaceConfig',
+                request_serializer=labgrid__coordinator__pb2.SetPlaceRemotePlaceConfigRequest.SerializeToString,
+                response_deserializer=labgrid__coordinator__pb2.SetPlaceRemotePlaceConfigResponse.FromString,
                 _registered_method=True)
 
 
@@ -147,13 +197,43 @@ class CoordinatorServicer:
         context.set_details('Method not implemented!')
         raise NotImplementedError('Method not implemented!')
 
+    def CreatePlace(self, request, context):
+        """Missing associated documentation comment in .proto file."""
+        context.set_code(grpc.StatusCode.UNIMPLEMENTED)
+        context.set_details('Method not implemented!')
+        raise NotImplementedError('Method not implemented!')
+
     def DeletePlace(self, request, context):
         """Missing associated documentation comment in .proto file."""
         context.set_code(grpc.StatusCode.UNIMPLEMENTED)
         context.set_details('Method not implemented!')
         raise NotImplementedError('Method not implemented!')
 
+    def GetPlace(self, request, context):
+        """Missing associated documentation comment in .proto file."""
+        context.set_code(grpc.StatusCode.UNIMPLEMENTED)
+        context.set_details('Method not implemented!')
+        raise NotImplementedError('Method not implemented!')
+
     def GetPlaces(self, request, context):
+        """Missing associated documentation comment in .proto file."""
+        context.set_code(grpc.StatusCode.UNIMPLEMENTED)
+        context.set_details('Method not implemented!')
+        raise NotImplementedError('Method not implemented!')
+
+    def ListPlaces(self, request, context):
+        """Missing associated documentation comment in .proto file."""
+        context.set_code(grpc.StatusCode.UNIMPLEMENTED)
+        context.set_details('Method not implemented!')
+        raise NotImplementedError('Method not implemented!')
+
+    def ListResources(self, request, context):
+        """Missing associated documentation comment in .proto file."""
+        context.set_code(grpc.StatusCode.UNIMPLEMENTED)
+        context.set_details('Method not implemented!')
+        raise NotImplementedError('Method not implemented!')
+
+    def ListPlaceResources(self, request, context):
         """Missing associated documentation comment in .proto file."""
         context.set_code(grpc.StatusCode.UNIMPLEMENTED)
         context.set_details('Method not implemented!')
@@ -213,6 +293,18 @@ class CoordinatorServicer:
         context.set_details('Method not implemented!')
         raise NotImplementedError('Method not implemented!')
 
+    def SharePlace(self, request, context):
+        """Missing associated documentation comment in .proto file."""
+        context.set_code(grpc.StatusCode.UNIMPLEMENTED)
+        context.set_details('Method not implemented!')
+        raise NotImplementedError('Method not implemented!')
+
+    def UnsharePlace(self, request, context):
+        """Missing associated documentation comment in .proto file."""
+        context.set_code(grpc.StatusCode.UNIMPLEMENTED)
+        context.set_details('Method not implemented!')
+        raise NotImplementedError('Method not implemented!')
+
     def CreateReservation(self, request, context):
         """Missing associated documentation comment in .proto file."""
         context.set_code(grpc.StatusCode.UNIMPLEMENTED)
@@ -231,7 +323,25 @@ class CoordinatorServicer:
         context.set_details('Method not implemented!')
         raise NotImplementedError('Method not implemented!')
 
+    def RefreshReservation(self, request, context):
+        """Missing associated documentation comment in .proto file."""
+        context.set_code(grpc.StatusCode.UNIMPLEMENTED)
+        context.set_details('Method not implemented!')
+        raise NotImplementedError('Method not implemented!')
+
     def GetReservations(self, request, context):
+        """Missing associated documentation comment in .proto file."""
+        context.set_code(grpc.StatusCode.UNIMPLEMENTED)
+        context.set_details('Method not implemented!')
+        raise NotImplementedError('Method not implemented!')
+
+    def ListReservations(self, request, context):
+        """Missing associated documentation comment in .proto file."""
+        context.set_code(grpc.StatusCode.UNIMPLEMENTED)
+        context.set_details('Method not implemented!')
+        raise NotImplementedError('Method not implemented!')
+
+    def SetPlaceRemotePlaceConfig(self, request, context):
         """Missing associated documentation comment in .proto file."""
         context.set_code(grpc.StatusCode.UNIMPLEMENTED)
         context.set_details('Method not implemented!')
@@ -255,15 +365,40 @@ def add_CoordinatorServicer_to_server(servicer, server):
                     request_deserializer=labgrid__coordinator__pb2.AddPlaceRequest.FromString,
                     response_serializer=labgrid__coordinator__pb2.AddPlaceResponse.SerializeToString,
             ),
+            'CreatePlace': grpc.unary_unary_rpc_method_handler(
+                    servicer.CreatePlace,
+                    request_deserializer=labgrid__coordinator__pb2.CreatePlaceRequest.FromString,
+                    response_serializer=labgrid__coordinator__pb2.CreatePlaceResponse.SerializeToString,
+            ),
             'DeletePlace': grpc.unary_unary_rpc_method_handler(
                     servicer.DeletePlace,
                     request_deserializer=labgrid__coordinator__pb2.DeletePlaceRequest.FromString,
                     response_serializer=labgrid__coordinator__pb2.DeletePlaceResponse.SerializeToString,
             ),
+            'GetPlace': grpc.unary_unary_rpc_method_handler(
+                    servicer.GetPlace,
+                    request_deserializer=labgrid__coordinator__pb2.GetPlaceRequest.FromString,
+                    response_serializer=labgrid__coordinator__pb2.GetPlaceResponse.SerializeToString,
+            ),
             'GetPlaces': grpc.unary_unary_rpc_method_handler(
                     servicer.GetPlaces,
                     request_deserializer=labgrid__coordinator__pb2.GetPlacesRequest.FromString,
                     response_serializer=labgrid__coordinator__pb2.GetPlacesResponse.SerializeToString,
+            ),
+            'ListPlaces': grpc.unary_unary_rpc_method_handler(
+                    servicer.ListPlaces,
+                    request_deserializer=labgrid__coordinator__pb2.ListPlacesRequest.FromString,
+                    response_serializer=labgrid__coordinator__pb2.ListPlacesResponse.SerializeToString,
+            ),
+            'ListResources': grpc.unary_unary_rpc_method_handler(
+                    servicer.ListResources,
+                    request_deserializer=labgrid__coordinator__pb2.ListResourcesRequest.FromString,
+                    response_serializer=labgrid__coordinator__pb2.ListResourcesResponse.SerializeToString,
+            ),
+            'ListPlaceResources': grpc.unary_unary_rpc_method_handler(
+                    servicer.ListPlaceResources,
+                    request_deserializer=labgrid__coordinator__pb2.ListPlaceResourcesRequest.FromString,
+                    response_serializer=labgrid__coordinator__pb2.ListPlaceResourcesResponse.SerializeToString,
             ),
             'AddPlaceAlias': grpc.unary_unary_rpc_method_handler(
                     servicer.AddPlaceAlias,
@@ -310,6 +445,16 @@ def add_CoordinatorServicer_to_server(servicer, server):
                     request_deserializer=labgrid__coordinator__pb2.AllowPlaceRequest.FromString,
                     response_serializer=labgrid__coordinator__pb2.AllowPlaceResponse.SerializeToString,
             ),
+            'SharePlace': grpc.unary_unary_rpc_method_handler(
+                    servicer.SharePlace,
+                    request_deserializer=labgrid__coordinator__pb2.SharePlaceRequest.FromString,
+                    response_serializer=labgrid__coordinator__pb2.SharePlaceResponse.SerializeToString,
+            ),
+            'UnsharePlace': grpc.unary_unary_rpc_method_handler(
+                    servicer.UnsharePlace,
+                    request_deserializer=labgrid__coordinator__pb2.UnsharePlaceRequest.FromString,
+                    response_serializer=labgrid__coordinator__pb2.UnsharePlaceResponse.SerializeToString,
+            ),
             'CreateReservation': grpc.unary_unary_rpc_method_handler(
                     servicer.CreateReservation,
                     request_deserializer=labgrid__coordinator__pb2.CreateReservationRequest.FromString,
@@ -325,10 +470,25 @@ def add_CoordinatorServicer_to_server(servicer, server):
                     request_deserializer=labgrid__coordinator__pb2.PollReservationRequest.FromString,
                     response_serializer=labgrid__coordinator__pb2.PollReservationResponse.SerializeToString,
             ),
+            'RefreshReservation': grpc.unary_unary_rpc_method_handler(
+                    servicer.RefreshReservation,
+                    request_deserializer=labgrid__coordinator__pb2.RefreshReservationRequest.FromString,
+                    response_serializer=labgrid__coordinator__pb2.RefreshReservationResponse.SerializeToString,
+            ),
             'GetReservations': grpc.unary_unary_rpc_method_handler(
                     servicer.GetReservations,
                     request_deserializer=labgrid__coordinator__pb2.GetReservationsRequest.FromString,
                     response_serializer=labgrid__coordinator__pb2.GetReservationsResponse.SerializeToString,
+            ),
+            'ListReservations': grpc.unary_unary_rpc_method_handler(
+                    servicer.ListReservations,
+                    request_deserializer=labgrid__coordinator__pb2.ListReservationsRequest.FromString,
+                    response_serializer=labgrid__coordinator__pb2.ListReservationsResponse.SerializeToString,
+            ),
+            'SetPlaceRemotePlaceConfig': grpc.unary_unary_rpc_method_handler(
+                    servicer.SetPlaceRemotePlaceConfig,
+                    request_deserializer=labgrid__coordinator__pb2.SetPlaceRemotePlaceConfigRequest.FromString,
+                    response_serializer=labgrid__coordinator__pb2.SetPlaceRemotePlaceConfigResponse.SerializeToString,
             ),
     }
     generic_handler = grpc.method_handlers_generic_handler(
@@ -423,6 +583,33 @@ class Coordinator:
             _registered_method=True)
 
     @staticmethod
+    def CreatePlace(request,
+            target,
+            options=(),
+            channel_credentials=None,
+            call_credentials=None,
+            insecure=False,
+            compression=None,
+            wait_for_ready=None,
+            timeout=None,
+            metadata=None):
+        return grpc.experimental.unary_unary(
+            request,
+            target,
+            '/labgrid.Coordinator/CreatePlace',
+            labgrid__coordinator__pb2.CreatePlaceRequest.SerializeToString,
+            labgrid__coordinator__pb2.CreatePlaceResponse.FromString,
+            options,
+            channel_credentials,
+            insecure,
+            call_credentials,
+            compression,
+            wait_for_ready,
+            timeout,
+            metadata,
+            _registered_method=True)
+
+    @staticmethod
     def DeletePlace(request,
             target,
             options=(),
@@ -450,6 +637,33 @@ class Coordinator:
             _registered_method=True)
 
     @staticmethod
+    def GetPlace(request,
+            target,
+            options=(),
+            channel_credentials=None,
+            call_credentials=None,
+            insecure=False,
+            compression=None,
+            wait_for_ready=None,
+            timeout=None,
+            metadata=None):
+        return grpc.experimental.unary_unary(
+            request,
+            target,
+            '/labgrid.Coordinator/GetPlace',
+            labgrid__coordinator__pb2.GetPlaceRequest.SerializeToString,
+            labgrid__coordinator__pb2.GetPlaceResponse.FromString,
+            options,
+            channel_credentials,
+            insecure,
+            call_credentials,
+            compression,
+            wait_for_ready,
+            timeout,
+            metadata,
+            _registered_method=True)
+
+    @staticmethod
     def GetPlaces(request,
             target,
             options=(),
@@ -466,6 +680,87 @@ class Coordinator:
             '/labgrid.Coordinator/GetPlaces',
             labgrid__coordinator__pb2.GetPlacesRequest.SerializeToString,
             labgrid__coordinator__pb2.GetPlacesResponse.FromString,
+            options,
+            channel_credentials,
+            insecure,
+            call_credentials,
+            compression,
+            wait_for_ready,
+            timeout,
+            metadata,
+            _registered_method=True)
+
+    @staticmethod
+    def ListPlaces(request,
+            target,
+            options=(),
+            channel_credentials=None,
+            call_credentials=None,
+            insecure=False,
+            compression=None,
+            wait_for_ready=None,
+            timeout=None,
+            metadata=None):
+        return grpc.experimental.unary_unary(
+            request,
+            target,
+            '/labgrid.Coordinator/ListPlaces',
+            labgrid__coordinator__pb2.ListPlacesRequest.SerializeToString,
+            labgrid__coordinator__pb2.ListPlacesResponse.FromString,
+            options,
+            channel_credentials,
+            insecure,
+            call_credentials,
+            compression,
+            wait_for_ready,
+            timeout,
+            metadata,
+            _registered_method=True)
+
+    @staticmethod
+    def ListResources(request,
+            target,
+            options=(),
+            channel_credentials=None,
+            call_credentials=None,
+            insecure=False,
+            compression=None,
+            wait_for_ready=None,
+            timeout=None,
+            metadata=None):
+        return grpc.experimental.unary_unary(
+            request,
+            target,
+            '/labgrid.Coordinator/ListResources',
+            labgrid__coordinator__pb2.ListResourcesRequest.SerializeToString,
+            labgrid__coordinator__pb2.ListResourcesResponse.FromString,
+            options,
+            channel_credentials,
+            insecure,
+            call_credentials,
+            compression,
+            wait_for_ready,
+            timeout,
+            metadata,
+            _registered_method=True)
+
+    @staticmethod
+    def ListPlaceResources(request,
+            target,
+            options=(),
+            channel_credentials=None,
+            call_credentials=None,
+            insecure=False,
+            compression=None,
+            wait_for_ready=None,
+            timeout=None,
+            metadata=None):
+        return grpc.experimental.unary_unary(
+            request,
+            target,
+            '/labgrid.Coordinator/ListPlaceResources',
+            labgrid__coordinator__pb2.ListPlaceResourcesRequest.SerializeToString,
+            labgrid__coordinator__pb2.ListPlaceResourcesResponse.FromString,
             options,
             channel_credentials,
             insecure,
@@ -720,6 +1015,60 @@ class Coordinator:
             _registered_method=True)
 
     @staticmethod
+    def SharePlace(request,
+            target,
+            options=(),
+            channel_credentials=None,
+            call_credentials=None,
+            insecure=False,
+            compression=None,
+            wait_for_ready=None,
+            timeout=None,
+            metadata=None):
+        return grpc.experimental.unary_unary(
+            request,
+            target,
+            '/labgrid.Coordinator/SharePlace',
+            labgrid__coordinator__pb2.SharePlaceRequest.SerializeToString,
+            labgrid__coordinator__pb2.SharePlaceResponse.FromString,
+            options,
+            channel_credentials,
+            insecure,
+            call_credentials,
+            compression,
+            wait_for_ready,
+            timeout,
+            metadata,
+            _registered_method=True)
+
+    @staticmethod
+    def UnsharePlace(request,
+            target,
+            options=(),
+            channel_credentials=None,
+            call_credentials=None,
+            insecure=False,
+            compression=None,
+            wait_for_ready=None,
+            timeout=None,
+            metadata=None):
+        return grpc.experimental.unary_unary(
+            request,
+            target,
+            '/labgrid.Coordinator/UnsharePlace',
+            labgrid__coordinator__pb2.UnsharePlaceRequest.SerializeToString,
+            labgrid__coordinator__pb2.UnsharePlaceResponse.FromString,
+            options,
+            channel_credentials,
+            insecure,
+            call_credentials,
+            compression,
+            wait_for_ready,
+            timeout,
+            metadata,
+            _registered_method=True)
+
+    @staticmethod
     def CreateReservation(request,
             target,
             options=(),
@@ -801,6 +1150,33 @@ class Coordinator:
             _registered_method=True)
 
     @staticmethod
+    def RefreshReservation(request,
+            target,
+            options=(),
+            channel_credentials=None,
+            call_credentials=None,
+            insecure=False,
+            compression=None,
+            wait_for_ready=None,
+            timeout=None,
+            metadata=None):
+        return grpc.experimental.unary_unary(
+            request,
+            target,
+            '/labgrid.Coordinator/RefreshReservation',
+            labgrid__coordinator__pb2.RefreshReservationRequest.SerializeToString,
+            labgrid__coordinator__pb2.RefreshReservationResponse.FromString,
+            options,
+            channel_credentials,
+            insecure,
+            call_credentials,
+            compression,
+            wait_for_ready,
+            timeout,
+            metadata,
+            _registered_method=True)
+
+    @staticmethod
     def GetReservations(request,
             target,
             options=(),
@@ -817,6 +1193,60 @@ class Coordinator:
             '/labgrid.Coordinator/GetReservations',
             labgrid__coordinator__pb2.GetReservationsRequest.SerializeToString,
             labgrid__coordinator__pb2.GetReservationsResponse.FromString,
+            options,
+            channel_credentials,
+            insecure,
+            call_credentials,
+            compression,
+            wait_for_ready,
+            timeout,
+            metadata,
+            _registered_method=True)
+
+    @staticmethod
+    def ListReservations(request,
+            target,
+            options=(),
+            channel_credentials=None,
+            call_credentials=None,
+            insecure=False,
+            compression=None,
+            wait_for_ready=None,
+            timeout=None,
+            metadata=None):
+        return grpc.experimental.unary_unary(
+            request,
+            target,
+            '/labgrid.Coordinator/ListReservations',
+            labgrid__coordinator__pb2.ListReservationsRequest.SerializeToString,
+            labgrid__coordinator__pb2.ListReservationsResponse.FromString,
+            options,
+            channel_credentials,
+            insecure,
+            call_credentials,
+            compression,
+            wait_for_ready,
+            timeout,
+            metadata,
+            _registered_method=True)
+
+    @staticmethod
+    def SetPlaceRemotePlaceConfig(request,
+            target,
+            options=(),
+            channel_credentials=None,
+            call_credentials=None,
+            insecure=False,
+            compression=None,
+            wait_for_ready=None,
+            timeout=None,
+            metadata=None):
+        return grpc.experimental.unary_unary(
+            request,
+            target,
+            '/labgrid.Coordinator/SetPlaceRemotePlaceConfig',
+            labgrid__coordinator__pb2.SetPlaceRemotePlaceConfigRequest.SerializeToString,
+            labgrid__coordinator__pb2.SetPlaceRemotePlaceConfigResponse.FromString,
             options,
             channel_credentials,
             insecure,
