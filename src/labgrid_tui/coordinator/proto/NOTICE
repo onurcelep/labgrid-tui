@@ -1,6 +1,6 @@
 labgrid-coordinator.proto is an unmodified copy of the coordinator protocol
 definition from the labgrid project (https://github.com/labgrid-project/labgrid),
-taken from: 387e92cad093a7c054fcf03786168c814500bc8a
+taken from: a7e6265b85cad23609e0ffa74abe564e6eddee13
 
 It is licensed under the GNU Lesser General Public License, version 2.1 or
 later; the licence text is in LICENSE.labgrid at the repository root. The
